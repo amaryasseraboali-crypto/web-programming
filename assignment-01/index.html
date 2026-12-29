@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 1: Internet, Web and Web 3.0 | Ammar Yasser</title>
+  <meta name="description" content="Short summaries on the Internet, the World Wide Web and Web 3.0, plus three recorded network requests.">
+  <link rel="icon" href="../assignment-02/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assignment-03/style.css">
+</head>
+<body>
+  <header>
+    <h1>Assignment 1</h1>
+    <p>Introduction to the Internet and the Web, by Ammar Yasser (250104372)</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="#internet-web">Internet vs. Web</a></li>
+      <li><a href="#web3">Web 3.0</a></li>
+      <li><a href="#network">Network requests</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article id="internet-web">
+      <h2>The Internet and the World Wide Web</h2>
+      <p>People often say "the Internet" when they mean "the Web", but they are two different things. The Internet is the network itself: millions of smaller networks joined together by cables, fibre, radio links and routers. Every device on it has an IP address, and data travels between devices in small packets using the TCP/IP protocols. It grew out of ARPANET, a research network that sent its first message in 1969.</p>
+      <p>The World Wide Web is a service that runs on top of that network. Tim Berners-Lee proposed it at CERN in 1989. It is a collection of pages and other resources that link to each other, and it rests on three ideas: HTML to describe a page, URLs to give every resource an address, and HTTP to request and deliver it. A browser asks a server for a URL, the server replies, and the browser draws the result.</p>
+      <p>The Web is only one of the services that use the Internet. Email uses SMTP, file transfer can use FTP, and online games and video calls often use their own protocols. All of these can work without opening a web page. The opposite is not true: without the Internet, or another network, a browser cannot reach a website.</p>
+      <p>A useful comparison is a road system. The Internet is the roads, and the Web is one delivery company that drives on them. In short, the Internet is the infrastructure that connects devices, and the Web is the linked information we reach through it.</p>
+    </article>
+
+    <article id="web3">
+      <h2>Web 3.0 and my opinion on its future</h2>
+      <p>Web 1.0 was mostly for reading: static pages written by a few people. Web 2.0 let everyone write as well, through social networks, blogs and video sites, but the platforms own the servers, the accounts and the data. Web 3.0, or Web3, is the idea of a web where users own their data and digital assets, without one company in the middle.</p>
+      <p>Three technologies support it. A <strong>blockchain</strong> is a shared ledger copied across many computers, so old records are very hard to change. A <strong>smart contract</strong> is a program stored on a blockchain, such as Ethereum, that runs automatically when its conditions are met. A <strong>dApp</strong> is an application that uses smart contracts as its backend, and users usually sign in with a crypto wallet instead of a password.</p>
+      <p>In my opinion, Web3 will not replace Web 2.0. It is still slow and confusing for normal users, a lost key can mean lost money, and scams are common. Many applications also work well with an ordinary database. However, I think some parts will last, especially digital ownership, payments between countries and certificates that anyone can verify. The most likely future is a mix, where familiar websites use blockchain quietly in the few places it helps.</p>
+    </article>
+
+    <article id="network">
+      <h2>Three requests from the Network tab</h2>
+      <p>Recorded on 28 December 2026 while loading <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">the HTML page on MDN Web Docs</a>.</p>
+      <table>
+        <caption>Requests made to developer.mozilla.org</caption>
+        <thead>
+          <tr>
+            <th scope="col">Resource</th>
+            <th scope="col">Method</th>
+            <th scope="col">Status code</th>
+            <th scope="col">Content-Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">/en-US/docs/Web/HTML</th>
+            <td>GET</td>
+            <td>200</td>
+            <td>text/html</td>
+          </tr>
+          <tr>
+            <th scope="row">styles-global.11c9a1a9ee9d6692.css</th>
+            <td>GET</td>
+            <td>200</td>
+            <td>text/css</td>
+          </tr>
+          <tr>
+            <th scope="row">runtime.a47cb930e9a16c92.js</th>
+            <td>GET</td>
+            <td>200</td>
+            <td>text/javascript</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>All three use GET because the browser is only asking for resources. Status 200 means each request succeeded, and Content-Type tells the browser how to handle the response.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 Ammar Yasser</small></p>
+  </footer>
+</body>
+</html>
