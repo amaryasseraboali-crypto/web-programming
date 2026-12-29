@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ammar's Web Notes | Learning HTML and CSS</title>
+  <meta name="description" content="A student blog by Ammar Yasser with short notes on semantic HTML and how the Internet and the Web work.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="Ammar's Web Notes logo" width="64" height="64">
+    <h1>Ammar's Web Notes</h1>
+    <p>Short notes from my Web Programming course</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="blog.html" aria-current="page">Blog</a></li>
+      <li><a href="../assignment-02/index.html">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <article class="card featured" id="semantic-html">
+        <h2>Why semantic HTML matters</h2>
+        <p class="meta">By Ammar Yasser, <time datetime="2026-12-28">28 December 2026</time></p>
+        <img src="images/semantic-layout.png" alt="Page plan with a header and nav on top, main with two articles beside an aside, and a footer below" width="800" height="400">
+        <p>A page made only of <code>&lt;div&gt;</code> tags can look fine, but the tags say nothing about the content. Semantic tags such as <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> and <code>&lt;article&gt;</code> name each part of the page.</p>
+        <p>This helps screen reader users jump to the part they need, helps search engines understand the page, and makes the code easier for me to read later.</p>
+      </article>
+
+      <img class="divider" src="images/divider.svg" alt="" width="240" height="16">
+
+      <article class="card" id="internet-web">
+        <h2>The Internet is not the Web</h2>
+        <p class="meta">By Ammar Yasser, <time datetime="2026-12-28">28 December 2026</time></p>
+        <img src="images/internet-services.png" alt="Diagram of the Internet in the centre, connected to a browser, email, games and video" width="800" height="400">
+        <p>The Internet is the network that connects devices. The Web is one service that runs on it, next to email, online games and video calls.</p>
+        <p>When I open a website, my browser uses the Internet to send an HTTP request, and the server sends the page back. I wrote more about this in <a href="../assignment-01/index.html">my first assignment</a>.</p>
+      </article>
+    </main>
+
+    <aside aria-label="Sidebar">
+      <section class="card">
+        <h2>Search MDN</h2>
+        <form role="search" action="https://developer.mozilla.org/en-US/search" method="get">
+          <label for="search">Search the web docs</label>
+          <input type="search" id="search" name="q" placeholder="e.g. article" required>
+          <button type="submit">Search</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>On this page</h2>
+        <ul>
+          <li><a href="#semantic-html">Why semantic HTML matters</a></li>
+          <li><a href="#internet-web">The Internet is not the Web</a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Useful links</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN: HTML</a></li>
+          <li><a href="https://validator.w3.org/">W3C HTML validator</a></li>
+          <li><a href="https://jigsaw.w3.org/css-validator/">W3C CSS validator</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer id="contact">
+    <h2>Contact me</h2>
+    <form action="mailto:ammar250104372@sut.edu.eg" method="post" enctype="text/plain">
+      <fieldset>
+        <legend>Your details</legend>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name" minlength="3" maxlength="60" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="phone">Phone (optional, 11 digits)</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="01[0-9]{9}" title="11 digits starting with 01">
+      </fieldset>
+
+      <fieldset>
+        <legend>Your message</legend>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" autocomplete="off" required></textarea>
+      </fieldset>
+
+      <button type="submit">Send message</button>
+    </form>
+    <p><small>&copy; 2026 Ammar Yasser. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
